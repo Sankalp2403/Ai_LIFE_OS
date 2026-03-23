@@ -1,0 +1,38 @@
+/* ===== DASHBOARD ===== */
+
+.progress-box {
+    margin-top: 10px;
+}
+
+.progress-bar {
+    height: 22px;
+    border-radius: 20px;
+    background: #e2e8f0;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 60%;
+    background: linear-gradient(90deg, #22c55e, #4ade80);
+    text-align: center;
+    color: white;
+    font-size: 0.8rem;
+    line-height: 22px;
+}
+
+/* stats cards */
+.stats {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    flex: 1;
+    min-width: 150px;
+    background: #6366f1;
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+}

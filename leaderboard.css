@@ -1,0 +1,26 @@
+/* ===== LEADERBOARD ===== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #1e293b;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tr:hover {
+    background: #f1f5f9;
+}
+
+/* highlight top 3 */
+.rank-1 { color: gold; font-weight: bold; }
+.rank-2 { color: silver; }
+.rank-3 { color: #cd7f32; }

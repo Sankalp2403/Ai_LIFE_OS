@@ -1,0 +1,20 @@
+<div class="container">
+    <link rel="stylesheet" href="style.css">
+    <div class="card">
+        <h2>AI Personal Guide</h2>
+        <div id="chat-box" style="height:300px; overflow-y:auto; border:1px solid #ddd; padding:10px; margin-bottom:10px;"></div>
+        <input type="text" id="user-msg" placeholder="Type your question..." style="width:80%; padding:8px;">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<script>
+function sendMessage() {
+    let msg = document.getElementById('user-msg').value;
+    let chatBox = document.getElementById('chat-box');
+    chatBox.innerHTML += "<p><b>You:</b> " + msg + "</p>";
+    chatBox.innerHTML += "<p><b>AI:</b> Processing...</p>";
+    document.getElementById('user-msg').value = '';
+    chatBox.scrollTop = chatBox.scrollHeight;
+}
+</script>
